@@ -17,6 +17,7 @@ Never add your config files to git for security reasons. Thoses files contains y
 ###  Common parameter names for production and sandbox environments ###
 - `identifier` _string()_ Login identifier at be2bill service
 - `password` _string()_ Password at be2bill service
-- `main_pool`  _string list()_  List of IP address masks (CIDR notation). IP addresses will be computed and set in application variable `{environment name}_net` at start.
+- `main_pool`  _string list()_  List of IP address masks (CIDR notation) for main servers. IP addresses will be computed and set into a `main_servers` variable under a `{environment name}_net` variable at start.
+- `backup_pool`  _string list()_  List of IP address masks (CIDR notation) for backup servers. IP addresses will be computed and set into a `backup_servers` variable under a `{environment name}_net` variable at start.
 
 ## Tunable parameters ##
