@@ -2,12 +2,16 @@
 [WARNING]
 Never add your config files to git for security reasons. Thoses files contains your personal credentials to access be2bill servers. A `.gitignore` avoid thoughtlessness git command but do not protect from `-f` (force) option !
 
-## Environment files
+## Environment files ##
 
-### Common file
+### `sys.config` Common file ###
+- ```env``` [***`both`***, ```production```, ```sandbox```] Start environment production and/or sandbox. Default to both.
 
-### Sandbox file
 
-### Production file
+### `sandbox.config` Sandbox file ###
 
-## Tunable parameters
+### Production file ###
+
+### `production.config` Common parameters for production and sandbox ###
+
+## Tunable parameters ##
