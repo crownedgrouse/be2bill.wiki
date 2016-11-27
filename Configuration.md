@@ -16,7 +16,7 @@ Never add your config files to git for security reasons. Thoses files contains y
 
 ###  Common parameter names for production and sandbox environments ###
 - `identifier` _string()_ Login identifier at be2bill service.
-- `password` _string()_ Password at be2bill service. Once loaded at start, this environment variable will be hidden with stars (*******) to avoid unnecessary 
+- `password` _string()_ Password at be2bill service. Once loaded at start, this environment variable will be immediately hidden with stars (*******) to avoid unnecessary vision. The real password is stored in a process of each environment. As far production processes cannot be traced/observed, this password is then protected at runtime from configuration read calls. This disposition is mainly a protection against involuntary display of sensitive information inside the web site while debugging.
 - `main_pool`  _string list()_  List of IP address masks (CIDR notation) for main servers. IP addresses will be computed and set into a `main_servers` variable under a `{environment name}_net` variable at start.
 - `backup_pool`  _string list()_  List of IP address masks (CIDR notation) for backup servers. IP addresses will be computed and set into a `backup_servers` variable under a `{environment name}_net` variable at start.
 - `main_url` _string()_ URL to join be2bill service, from document root (i.e from first '/', without https://host:port part). Complete URL will be computed by picking randomly hosts at runtime.
