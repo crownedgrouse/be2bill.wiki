@@ -19,5 +19,7 @@ Never add your config files to git for security reasons. Thoses files contains y
 - `password` _string()_ Password at be2bill service
 - `main_pool`  _string list()_  List of IP address masks (CIDR notation) for main servers. IP addresses will be computed and set into a `main_servers` variable under a `{environment name}_net` variable at start.
 - `backup_pool`  _string list()_  List of IP address masks (CIDR notation) for backup servers. IP addresses will be computed and set into a `backup_servers` variable under a `{environment name}_net` variable at start.
+- `main_url` _string()_ URL to join be2bill service, from document root (i.e from first '/', without https://host:port part). Complete URL will be computed by picking randomly hosts at runtime.
+- `backup_url` _string()_ Same than `main_url` but for backup servers, if different. If not set, or set empty, `main_url` is used.
 
 ## Tunable parameters ##
