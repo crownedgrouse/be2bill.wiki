@@ -4,14 +4,14 @@ Never add your config files to git for security reasons. Thoses files contains y
 
 ## Environment files ##
 
-### `sys.config` Common file ###
+### `sys.config` : Common file ###
 - ```env``` [***`both`***, ```production```, ```sandbox```] Start environment production and/or sandbox. Default to both.
 
 
-### `sandbox.config` Sandbox file ###
+### `sandbox.config` : Sandbox file ###
 
-### Production file ###
+### `production.config` : Production file ###
 
-### `production.config` Common parameters for production and sandbox ###
+###  Common parameters for production and sandbox ###
 
 ## Tunable parameters ##
